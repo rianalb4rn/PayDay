@@ -1,0 +1,23 @@
+{
+  "reactive": "0x49B491CCc11077e350b3Faaf9a6F742407ff7ba6",
+  "vault": "0x49B491CCc11077e350b3Faaf9a6F742407ff7ba6",
+  "deployer": "0xF9943e79E63959f001FcaC9E90De854f272c65eF",
+  "chains": {
+    "reactive": "Reactive Lasna (5318007)",
+    "vault": "Base Sepolia (84532)"
+  },
+  "txs": {
+    "deployReactive": "0x9469cee00f4f11df00205ed3a90a7adb6b9454210ab02e6fb4f46518db013a0d",
+    "fundReactive": "0x4b53772a1ac90a2d6b33764ed1b7113f7c4387dd9f02c9e529dfb06702336212",
+    "deployVault": "0x8d05b1b440010a8b5cd9b3f0d2469ced1d8831445e7ccf26289758f5463ee41c",
+    "setVault": "0x272e8e2a48def9aaad504848750f94441c6a1ca3541ff7e0c57f3b54d33cfba3",
+    "configure": "0xe0824b0ef983a9ef57837e6ee0d7adf1c7b7678dc5a22b655305452cbde48d4f",
+    "react": "0xa011b363e36d011a565806d836937f8a3d77a9e1adf5253d8ea5c47d5fe2bc01",
+    "callback": "0x21f758d2a018f8f500765c6ca9df553e82d7101643ae11c28ade66d084081f39",
+    "callback_note": "delivered but vault skipped (reason 2, not due yet) \u2014 first PaymentReleased still pending",
+    "resubscribe": {
+      "pauseCron": "0x405a8f404c65554e4b8446bc6aa6799c038687c5eca29204e25c23541c64d4d6",
+      "resumeCron": "0xe277534d9892d27f046901a989435c10bbe1d084b0c01762a463afe2f519fbef"
+    }
+  }
+}
